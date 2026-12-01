@@ -4,8 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Scholarboard</title>
+    <meta name="description" content="Track every scholarship you're applying to, group similar essay prompts, and tailor one master essay for each." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#1f2a44" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Scholarboard" />
+    <meta property="og:description" content="Track every scholarship you're applying to, group similar essay prompts, and tailor one master essay for each." />
+    <meta property="og:url" content="https://imangacreator.github.io/ScholarBoard/" />
+    <meta property="og:image" content="https://imangacreator.github.io/ScholarBoard/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem('scholarboard-theme'); } catch (e) {}
+        if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
