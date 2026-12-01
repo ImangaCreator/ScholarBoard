@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom';
+import ThemePicker from './ThemePicker.jsx';
 
 const LINKS = [
   { to: '/', label: 'Home', icon: <path d="M3 11l9-7 9 7M5 10v10h14V10" /> },
@@ -18,12 +19,13 @@ export default function Sidebar() {
       </div>
       {LINKS.map((l) => (
         <NavLink key={l.to} to={l.to} end={l.to === '/'} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')}>
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
             {l.icon}
           </svg>
-          {l.label}
+          <span>{l.label}</span>
         </NavLink>
       ))}
+      <ThemePicker compact />
     </nav>
   );
 }
