@@ -45,3 +45,22 @@ export function byDeadline(a, b) {
   if (!db) return -1;
   return da - db;
 }
+
+export function isOverdue(s, today = startOfToday()) {
+  const d = daysUntil(s.deadline, today);
+  return !isDone(s) && d !== null && d < 0;
+}
+
+export function countWords(text) {
+  const t = (text || '').trim();
+  return t ? t.split(/\s+/).length : 0;
+}
+
+export function essayWords(s) {
+  return countWords(s.essay);
+}
+
+export function reqProgress(s) {
+  const r = s.requirements || [];
+  return { done: r.filter((x) => x.done).length, total: r.length };
+}
